@@ -144,8 +144,6 @@ git clone -b v1 https://github.com/alibaba-damo-academy/WorldOlympiad.git
 
 ## 📖 Citation
 
-<details>
-<summary><b>WorldOlympiad 2.0 (arXiv:2611.41757)</b></summary>
 
 ```bibtex
 @article{wang2026worldolympiad2,
@@ -160,10 +158,7 @@ git clone -b v1 https://github.com/alibaba-damo-academy/WorldOlympiad.git
   url           = {https://arxiv.org/abs/2611.41757}
 }
 ```
-</details>
 
-<details>
-<summary><b>WorldOlympiad 1.0 (arXiv:2606.11129)</b></summary>
 
 ```bibtex
 @misc{zhao2026worldolympiadworldmodelsurvive,
@@ -178,4 +173,3 @@ git clone -b v1 https://github.com/alibaba-damo-academy/WorldOlympiad.git
   url           = {https://arxiv.org/abs/2606.11129}
 }
 ```
-</details>
