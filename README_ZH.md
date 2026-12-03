@@ -8,7 +8,7 @@
   <a href="https://alibaba-damo-academy.github.io/WorldOlympiad"><img src="https://img.shields.io/badge/Project%20Page-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
   <a href="https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v1"><img src="https://img.shields.io/badge/WorldOlympiad%201.0-v1-2563eb?style=for-the-badge&logo=github" alt="WorldOlympiad 1.0"></a>
   <a href="https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2"><img src="https://img.shields.io/badge/WorldOlympiad%202.0-v2-0f9f6e?style=for-the-badge&logo=github" alt="WorldOlympiad 2.0"></a>
-  <a href="https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset"></a>
+  <a href="https://huggingface.co/datasets/ziplab/WorldOlympiad2.0"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/English-1677FF?style=for-the-badge" alt="English README"></a>
 </p>
 
@@ -34,7 +34,7 @@
 > [!IMPORTANT]
 > 🚀 **我们正式发布了 WorldOlympiad 2.0！**  
 > 全新推出 **WorldOlympiad 2.0**（*面向具身世界模型的自进化 Agent Harness 与连续动作评测*）——包含 **1,100** 个评测案例、**300** 条全新采集的 AgileX Piper 双臂真机演示、**2,500** 次多模型原生协议 Rollout，以及开箱即用的 **Auto-Adapter** 与 **HF 数据集路由 Skill**。  
-> 👉 立即体验：[**项目主页 (`#v2`)**](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2) · [**论文 (`arXiv:2611.41757`)**](https://arxiv.org/abs/2611.41757) · [**`v2` 代码分支**](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2) · [**HuggingFace 数据集**](https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0) · [**🏆 在线榜单**](https://huggingface.co/spaces/Chengzhiwww/WorldOlympiad2.0-Leaderboard)
+> 👉 立即体验：[**项目主页 (`#v2`)**](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2) · [**论文 (`arXiv:2611.41757`)**](https://arxiv.org/abs/2611.41757) · [**`v2` 代码分支**](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2) · [**HuggingFace 数据集**](https://huggingface.co/datasets/ziplab/WorldOlympiad2.0) · [**🏆 在线榜单**](https://huggingface.co/spaces/ziplab/WorldOlympiad2.0-Leaderboard)
 
 > **生成模型真的能充当可靠的“世界模拟器”，而不只是画面好看的视频生成器吗？**  
 > **WorldOlympiad** 系列从 **1.0** 的长视频三项全能评测（**物理 · 3D 几何 · 交互**），演进至 **2.0** 面向具身操作的 **自进化 Agent Harness** 与 **连续动作评测（CAE）**。
@@ -49,8 +49,8 @@
   <a href="https://alibaba-damo-academy.github.io/WorldOlympiad/#v2"><img src="https://img.shields.io/badge/Project%20Page-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page 2.0"></a>
   <a href="https://arxiv.org/abs/2611.41757"><img src="https://img.shields.io/badge/Paper-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="Paper 2.0"></a>
   <a href="https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2"><img src="https://img.shields.io/badge/Code-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Code v2"></a>
-  <a href="https://huggingface.co/datasets/Chengzhiwww/WorldOlympiad2.0"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset 2.0"></a>
-  <a href="https://huggingface.co/spaces/Chengzhiwww/WorldOlympiad2.0-Leaderboard"><img src="https://img.shields.io/badge/Leaderboard-0f9f6e?style=for-the-badge&logo=huggingface&logoColor=white" alt="Leaderboard 2.0"></a>
+  <a href="https://huggingface.co/datasets/ziplab/WorldOlympiad2.0"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset 2.0"></a>
+  <a href="https://huggingface.co/spaces/ziplab/WorldOlympiad2.0-Leaderboard"><img src="https://img.shields.io/badge/Leaderboard-0f9f6e?style=for-the-badge&logo=huggingface&logoColor=white" alt="Leaderboard 2.0"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/English-1677FF?style=for-the-badge" alt="English 2.0"></a>
 </p>
 
